@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf4fc">
+  <title>My Portfolio | Developer & Researcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#home" class="logo">❄ Stella's Portfolio<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>      
+      <a href="#contact" class="nav-contact">Let's Connect ↗</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">✦ DEVELOPER · RESEARCHER · CREATOR</span>
+
+        <h1>
+          Turning ideas into
+          <span class="gradient-text">something meaningful.</span>
+        </h1>
+
+        <!-- <p class="hero-description">
+          Welcome to my digital space. I explore technology,
+          build creative solutions, and conduct research
+          to understand the world around us.
+        </p> -->
+
+        <div class="hero-buttons">
+            <!-- there's a secondary class of white btns but ive opted to not use them -->
+          <a href="#research" class="btn primary">Discover my research ✦ </a>
+          <a href="#projects" class="btn primary">Explore my work ↗ </a>
+          <a href="#contact" class="btn primary">Contact me ✉ </a>
+        </div>
+      </div>
+
+      
+      <div class="hero-art">
+        <div class="ice-orb">
+          <span>❄</span>
+        </div>
+        <div class="floating-tag tag-one">Building things ✧</div>
+        <div class="floating-tag tag-two">Always learning</div>
+      </div>
+
+      
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="section research-section" id="research">
+      <div class="research-card glass-card">
+        <div class="research-content">
+          <span class="eyebrow">✦ RESEARCH SPOTLIGHT</span>
+          <h2>Autonomous Robotic Scanning for Smart Manufacturing<br>
+            <span class="gradient-text">Explore my research:</span>
+          </h2>
+          <p>
+            A robotic framework that integrates autonomous 
+            object detection, localization, and 3D scanning
+            by supporting multi-robot collaboration and human oversight,
+            the system achieves 95.5% object detection accuracy, over 93% precision, 
+            over 95% recall, and an 84.4% scanning and measurement success rate, 
+            demonstrating strong potential for scalable smart-factory deployment.
+          </p>
+
+          <!-- <div class="research-meta">
+            <span>Academic paper</span>
+            <span>Research presentation</span>
+            <span>8 chapters</span>
+          </div> -->
+
+          <div class="hero-buttons">
+            <button class="btn primary" id="openSlides">
+              Click to Explore the Research ↗
+            </button>
+
+            <!-- <a href="assets/research-paper.pdf"
+              class="btn secondary" download>
+              Download full paper ↓
+            </a> -->
+          </div>
+        </div>
+
+        <div class="research-decoration">
+          <div class="paper-icon">
+            <span>📑</span>
+            <small>RESEARCH<br>DOCUMENT</small>
+          </div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <span class="eyebrow">MY WORK</span>
+        <h2>Things I've created.</h2>
+        <p>A collection of projects, experiments, and ideas.</p>
+      </div>
+    <!-- moved skills up here instead of under about -->
+      <div class="skills">
+        <h3>Technologies & Skills</h3>
+        <div class="skill-tags">
+          <span>Python</span><span>Java</span>
+          <span>C#/.NET</span><span>C/C++</span>
+          <span>Git</span><span>SQL</span>
+          <span>JavaScript</span><span>HTML/CSS</span>
+        </div>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="glass-card project-card">
+          <div class="project-visual visual-one">⌘</div>
+          <div class="project-info">
+            <span class="project-type">WEB DEVELOPMENT</span>
+            <h3>Cinema E-Booking System</h3>
+            <p>Collaborated on frontend and backend functionality for a full-stack 
+                cinema booking platform, implementing
+authentication, reservations, payments, and booking history management</p>
+            <div class="skill-tags">
+              <span>JavaScript</span><span>Java Springboot</span>
+            </div>
+            <!-- <a href="#" class="text-link">GitHub repository ↗</a> -->
+          </div>
+        </article>
+
+        <article class="glass-card project-card">
+          <div class="project-visual visual-two">⌁</div>
+          <div class="project-info">
+            <span class="project-type">SOFTWARE DEVELOPMENT</span>
+            <h3>GeoLocator</h3>
+            <p>A web application that allows users to enter the name of a city and receive real-time geographical coordinates and a 
+                visual representation of the city's location on an interactive map.</p>
+            <div class="skill-tags">
+              <span>Java</span>
+            </div>
+            <!-- <a href="#" class="text-link">GitHub repository ↗</a> -->
+          </div>
+        </article>
+
+        <article class="glass-card project-card">
+          <div class="project-visual visual-three">✧</div>
+          <div class="project-info">
+            <span class="project-type">SYSTEMS PROGRAMMING</span>
+            <h3>Unix Shell</h3>
+            <p>Developed a Unix-like shell supporting command execution, argument parsing, and process management using
+fork(), exec(), and wait(). dded input/output redirection functionality through file descriptor manipulation and system-level I/O operations.</p>
+            <div class="skill-tags">
+              <span>C</span><span>POSIX</span>
+            </div>
+            <!-- <a href="https://www.figma.com/proto/4zTdf1dkR7fdswVKLWCM3L/HiveMind?page-id=0%3A1&type=design&node-id=400-3467&viewport=83%2C790%2C0.04&t=a0KXc00qNdhHEU5H-1&scaling=contain&starting-point-node-id=400%3A3467&content-scaling=fixed"  -->
+            <!-- class="text-link">View Figma ↗</a> -->
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-heading">
+        <span class="eyebrow">A LITTLE ABOUT ME</span>
+        <h2>Curiosity drives everything.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass-card about-card">
+          <span class="card-icon">✧</span>
+          <h3>Who I am</h3>
+          <p>
+            My name is Stella! I have B.S in Computer Science.
+            I build and work on projects for fun.
+          </p>
+        </div>
+
+        <div class="glass-card about-card">
+          <span class="card-icon">❄</span>
+          <h3>What I value</h3>
+          <p>
+            I’m interested in Smart Manufacturing, Machine Learning, 
+            Software Engineering, Embedded Development, and 
+            Robotics/Mechatronics roles!
+          </p>
+        </div>
+
+        <div class="glass-card about-card">
+          <span class="card-icon">⌘</span>
+          <h3>What I do</h3>
+          <p>
+            I'm exploring different languages, libraries, 
+            and frameworks through personal projects to 
+            improve my skills.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- <div class="skills">
+        <h3>Technologies & Skills</h3>
+        <div class="skill-tags">
+          <span>Python</span><span>Java</span>
+          <span>C#/.NET</span><span>C/C++</span>
+          <span>Git</span><span>SQL</span>
+          <span>JavaScript</span><span>HTML/CSS</span>
+        </div>
+      </div> -->
+      
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="contact-card glass-card">
+        <span class="eyebrow">LET'S CONNECT</span>
+        <h2>Have an idea? Let's talk.</h2>
+        <p>I'm always interested in interesting projects,
+          research discussions, and new opportunities.</p>
+
+        <a href="mailto:stella42044@gmail.com" class="btn primary">
+          Send me an email ↗
+        </a>
+
+        <div class="social-links">
+          <a href="https://github.com/Stella4444">GitHub ↗</a>
+          <!-- <a href="#">LinkedIn ↗</a> -->
+          <!-- <a href="#">Google Scholar ↗</a> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">❄ Stella's Portfolio.</a>
+    <p>Designed with curiosity and a little bit of ice. © 2026</p>
+  </footer>
+
+  <!-- RESEARCH SLIDESHOW MODAL -->
+  <div class="presentation" id="presentation"
+    role="dialog" aria-modal="true"
+    aria-label="Research presentation" aria-hidden="true">
+
+    <div class="presentation-header">
+      <span>❄ RESEARCH PRESENTATION</span>
+      <button id="closeSlides" aria-label="Close presentation">✕</button>
+    </div>
+
+    <div class="slide-container">
+      <div class="slide-counter" id="slideCounter">01 / 07</div>
+
+      <div class="slide-content" id="slideContent"
+        aria-live="polite">
+      </div>
+
+      <div class="slide-progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <div class="slide-controls">
+        <button id="prevSlide" class="btn secondary">← Previous</button>
+        <div id="slideDots" class="slide-dots"></div>
+        <button id="nextSlide" class="btn primary">Next →</button>
+      </div>
+
+      <p class="keyboard-hint">
+        Use ← → arrow keys to navigate · ESC to close
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
